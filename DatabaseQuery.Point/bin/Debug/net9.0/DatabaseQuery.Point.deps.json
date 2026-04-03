@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DatabaseQuery.Point/1.0.0": {
+        "dependencies": {
+          "DatabaseQuery.Linq": "1.0.0"
+        },
+        "runtime": {
+          "DatabaseQuery.Point.dll": {}
+        }
+      },
+      "DatabaseQuery.Linq/1.0.0": {
+        "runtime": {
+          "DatabaseQuery.Linq.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DatabaseQuery.Point/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DatabaseQuery.Linq/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\bin\Debug\net9.0\DatabaseQuery.Linq.deps.json
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\bin\Debug\net9.0\DatabaseQuery.Linq.dll
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\bin\Debug\net9.0\DatabaseQuery.Linq.pdb
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\DatabaseQuery.Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\DatabaseQuery.Linq.AssemblyInfoInputs.cache
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\DatabaseQuery.Linq.AssemblyInfo.cs
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\DatabaseQuery.Linq.csproj.CoreCompileInputs.cache
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\DatabaseQuery.Linq.dll
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\refint\DatabaseQuery.Linq.dll
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\DatabaseQuery.Linq.pdb
+C:\Users\lekeu\Desktop\Learn\DatabaseQueryS1\DatabaseQuery.Linq\DatabaseQuery.Linq\obj\Debug\net9.0\ref\DatabaseQuery.Linq.dll
